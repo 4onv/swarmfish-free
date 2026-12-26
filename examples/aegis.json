@@ -1,0 +1,29 @@
+{
+  "assumptions": [
+    "Pro does not exist yet: paid_value=5 assumes hosted API + team policy + audit trail people actually want.",
+    "free_value=8: the free core is strong, so it cannibalises Pro unless a trigger hits (paying customer, compliance ask, incident, directory submissions).",
+    "proof=5: 187 tests + live demo are real, but zero paying users and no published false-positive rate on real peers yet.",
+    "distribution=3: hackathon + reels + 5 emails/5 DMs a day is effort, not a channel yet.",
+    "ease=7 assumes npx works first try; npm latest is still 19.0.0 vs site v21.4.0, which hurts a trust product.",
+    "Price $9/mo is a hypothesis to fake-door test against $12, charge nothing."
+  ],
+  "category_timing": 7,
+  "differentiation": 7,
+  "distribution": 3,
+  "ease": 7,
+  "free_value": 8,
+  "name": "Aegis Pro (hypothesis)",
+  "paid_value": 5,
+  "pain_solved": 7,
+  "pitch": "Stamp first, connect second: Aegis checks peer agent websites before your agent connects (16 checks, safe 100 ALLOW / malicious 0 BLOCK). Free open-source core + MCP; hypothetical Pro = hosted API, team policy, audit evidence.",
+  "price_monthly": 9,
+  "proof": 5,
+  "real_evidence": [
+    "Live v21.4.0, 187/187 tests, safe 100 ALLOW / malicious 0 BLOCK, Devpost SUBMITTED (deadline 2027-01-11).",
+    "1 external contributor (aaqilmohamedkt): PRs #11/#12 merged, #13 open. GitHub 0 stars, 1 fork (2026-12-26).",
+    "npm aegis-trust-firewall@19.0.0: 331 downloads on 2026-12-25 including automated/mirror fetches - not 331 users.",
+    "5 outreach emails sent 2026-12-26: no replies yet, 1 bounce (a2bignite). Social: 0 likes/comments on Aegis reels so far.",
+    "Founder-skill panel (20 simulated buyers) said 0 buy / 20 pass at $12 - also simulated, not customers."
+  ],
+  "setup_minutes": 10
+}
