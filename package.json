@@ -1,0 +1,14 @@
+{
+  "name": "swarmfish-free",
+  "version": "0.1.0",
+  "description": "Free swarm-simulated customers. No API keys, no network. Simulated agents are not customers.",
+  "license": "MIT",
+  "author": "pro451",
+  "homepage": "https://github.com/pro451/swarmfish-free",
+  "repository": { "type": "git", "url": "git+https://github.com/pro451/swarmfish-free.git" },
+  "bugs": { "url": "https://github.com/pro451/swarmfish-free/issues" },
+  "bin": { "swarmfish": "bin/swarmfish.js" },
+  "files": ["bin", "scripts", "examples", "README.md", "LICENSE", "SKILL.md"],
+  "keywords": ["swarm", "simulation", "validation", "pricing", "startup", "agent", "no-api-key"],
+  "engines": { "node": ">=18" }
+}

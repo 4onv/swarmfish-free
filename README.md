@@ -17,6 +17,14 @@ cat out/swarm-results.md
 
 Python 3.10+. No dependencies to install.
 
+## npm
+
+Package `swarmfish-free@0.1.0` is prepared (`package.json` + `bin/swarmfish.js`, needs Python 3.10+ on PATH). Publish is pending a reconnected npm token — until it lands on the registry, use the git clone above. Once live:
+
+```sh
+npx -y swarmfish-free --config examples/aegis.json --agents 500 --out-dir out
+```
+
 ## Make your own config
 
 Copy `examples/aegis.json` and edit:
