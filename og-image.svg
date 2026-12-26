@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f6f1e5"/>
+<rect x="36" y="36" width="1128" height="558" fill="none" stroke="#14262b" stroke-width="4"/>
+<text x="80" y="220" font-family="Georgia,serif" font-size="118" fill="#14262b">SWARM<tspan fill="#075e63">FISH</tspan></text>
+<text x="84" y="300" font-family="Georgia,serif" font-size="42" fill="#14262b">500 fake customers judge your startup.</text>
+<text x="84" y="362" font-family="monospace" font-size="28" letter-spacing="4" fill="#c22e1a">FREE · OPEN SOURCE · NO API KEYS</text>
+<g fill="none" stroke="#075e63" stroke-width="7">
+<path d="M120 500 Q210 440 300 500 Q210 560 120 500Z"/><path d="M300 500 L360 462 V538Z" fill="#c22e1a" stroke="none"/>
+<path d="M430 500 Q520 440 610 500 Q520 560 430 500Z"/><path d="M610 500 L670 462 V538Z" fill="#c22e1a" stroke="none"/>
+<path d="M740 500 Q830 440 920 500 Q830 560 740 500Z"/><path d="M920 500 L980 462 V538Z" fill="#c22e1a" stroke="none"/>
+</g></svg>
