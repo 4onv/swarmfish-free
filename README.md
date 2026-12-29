@@ -1,6 +1,10 @@
 # SwarmFish Free
 
+By **Hanshik Raj Nagula**, Founder of **Veltrix Solutions** — https://pro451.github.io/ · GitHub [@pro451](https://github.com/pro451)
+
 Free, original swarm-simulated customers. No API keys, no network, Python stdlib only.
+
+**Website / live demo: https://pro451.github.io/swarmfish-free/**
 
 Persona agents move unaware → aware → interested → trial → paying/passed over rounds, with word-of-mouth and random "trigger" events. Use it to stress-test an idea's pricing and objections **before** a real test.
 
