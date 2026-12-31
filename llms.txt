@@ -1,0 +1,8 @@
+# SwarmFish Free
+> Free, open-source MiroFish-style swarm simulator. 500 simulated customers judge a startup idea, pricing and objections before launch. No API keys, no network, Python stdlib only. Simulated agents are not customers.
+- Website: https://pro451.github.io/swarmfish-free/
+- GitHub: https://github.com/pro451/swarmfish-free
+- Sister project: https://pro451.github.io/aegis-open-agentic-web/
+
+- SwarmFish / MiroFish alternative page: https://pro451.github.io/swarmfish-free/alternative.html
+- All Veltrix alternatives: https://pro451.github.io/alternatives.html
